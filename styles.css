@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(#ffd6e8, #fff);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.nav button, a button {
+  background: #ff9acb;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.gallery .grid {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 220px;
+  border-radius: 20px;
+  cursor: pointer;
+  animation: slideIn 1s forwards;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100vw); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.big-love {
+  position: fixed;
+  font-size: 80px;
+  animation: bigPop 1.2s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes bigPop {
+  0% { transform: scale(0.2); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+/* 🌟 Efek Bintang, Bunga, Balon */
+.star, .balloon, .flower {
+  position: fixed;
+  pointer-events: none;
+  font-size: 24px;
+}
+@keyframes fallStar { to { transform: translateY(110vh); opacity: 0; } }
+@keyframes floatBalloon { to { transform: translateY(-120vh); opacity: 0; } }
+@keyframes fallFlower { to { transform: translateY(120vh) rotate(360deg); opacity: 0; } }
+.star { animation: fallStar linear forwards; }
+.balloon { animation: floatBalloon linear forwards; }
+.flower { animation: fallFlower linear forwards; }
